@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ferbri+</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header>
+    <div class="logo-container">
+      <img src="img/Logo.png" alt="Ferbri+ Logo" height="80">
+      <h1>Ferbri+</h1>
+    </div>
+
+    <nav>
+      <div class="nav-contenedor">
+        <button class="menu" onclick="toggleMenu(this)">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-enlaces" id="navEnlaces">
+          <a href="index.html">Inicio</a>
+          <a href="SobreNosotros.html">Sobre Nosotros</a>
+          <a href="Productos.html">Productos</a>
+          <a href="ofertas.html">Ofertas</a>
+          <a href="blog.html">Blog</a>
+          <a href="contactanos.html">Contactanos</a>
+        </div>
+
+        <!-- Carrito -->
+        <div class="carrito-icono" onclick="toggleCarrito()">
+          🛒 <span id="carrito-count">0</span>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <section id="nosotros" class="productos">
+  <h2>Sobre Nosotros</h2>
+  <div class="productos-grid">
+    <div class="producto">
+      <div class="producto-img-container">
+        <img src="img/ferlg.jpg" alt="Equipo Ferbri+">
+        <h3 class="titulo-img">Quiénes Somos</h3>
+      </div>
+      <div class="producto-info">
+        <p>
+          Ferbri+ es un proyecto creado para modernizar la gestión y atención en farmacias tradicionales. 
+          Nuestro objetivo es ofrecer una plataforma accesible que permita administrar productos, 
+          controlar el inventario y brindar una experiencia rápida y confiable a los clientes.
+        </p>
+      </div>
+    </div>
+
+    <div class="producto">
+      <div class="producto-img-container">
+        <img src="img/ferlg2.jpg" alt="Misión">
+        <h3 class="titulo-img">Misión</h3>
+      </div>
+      <div class="producto-info">
+        <p>
+          Facilitar la digitalización de farmacias mediante herramientas intuitivas, 
+          seguras y eficientes que mejoren la organización interna y el servicio al cliente, 
+          contribuyendo al crecimiento de los pequeños y medianos negocios farmacéuticos.
+        </p>
+      </div>
+    </div>
+
+    <div class="producto">
+      <div class="producto-img-container">
+        <img src="img/ferlg3.jpge" alt="Visión">
+        <h3 class="titulo-img">Visión</h3>
+      </div>
+      <div class="producto-info">
+        <p>
+          Convertirnos en la plataforma líder de gestión farmacéutica en Bolivia, 
+          impulsando la innovación y garantizando que cada farmacia tenga acceso a tecnología 
+          moderna para ofrecer un servicio más rápido, humano y confiable.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+ <!-- Carrito -->
+  <div id="carrito" class="carrito">
+  <button class="cerrar-carrito" onclick="toggleCarrito()">×</button>
+  <h3>Carrito de compras</h3>
+  <div id="carrito-items"></div>
+  <p>Total: $<span id="carrito-total">0.00</span></p>
+  <button class="btn" onclick="vaciarCarrito()">Vaciar Carrito</button>
+</div>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ferbri+. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

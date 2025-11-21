@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ferbri+</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header>
+    <div class="logo-container">
+      <img src="img/Logo.png" alt="Ferbri+ Logo" height="80">
+      <h1>Ferbri+</h1>
+    </div>
+
+    <nav>
+      <div class="nav-contenedor">
+        <button class="menu" onclick="toggleMenu(this)">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-enlaces" id="navEnlaces">
+          <a href="index.html">Inicio</a>
+          <a href="SobreNosotros.html">Sobre Nosotros</a>
+          <a href="Productos.html">Productos</a>
+          <a href="ofertas.html">Ofertas</a>
+          <a href="blog.html">Blog</a>
+          <a href="contactanos.html">Contactanos</a>
+        </div>
+
+        <!-- Carrito -->
+        <div class="carrito-icono" onclick="toggleCarrito()">
+          🛒 <span id="carrito-count">0</span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero / Inicio -->
+<section id="inicio" class="hero-video">
+  <video autoplay muted loop playsinline class="video-bg">
+    <source src="videos/Video.mp4" type="video/mp4">
+    Tu navegador no soporta videos HTML5.
+  </video>
+
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1>Bienvenido a <span>Ferbri+</span></h1>
+    <p>Tu farmacia digital de confianza. Salud y tecnología al alcance de un clic.</p>
+    <div class="hero-buttons">
+      <a href="#productos" class="btn">Ver Productos</a>
+      <a href="#contacto" class="btn btn-secondary">Contáctanos</a>
+    </div>
+  </div>
+</section>
+
+<section id="nosotros" class="productos">
+  <h2>Sobre Nosotros</h2>
+  <div class="productos-grid">
+    <div class="producto">
+      <div class="producto-img-container">
+        <img src="img/ferlg.jpg" alt="Equipo Ferbri+">
+        <h3 class="titulo-img">Quiénes Somos</h3>
+      </div>
+      <div class="producto-info">
+        <p>
+          Ferbri+ es un proyecto creado para modernizar la gestión y atención en farmacias tradicionales. 
+          Nuestro objetivo es ofrecer una plataforma accesible que permita administrar productos, 
+          controlar el inventario y brindar una experiencia rápida y confiable a los clientes.
+        </p>
+      </div>
+    </div>
+
+    <div class="producto">
+      <div class="producto-img-container">
+        <img src="img/ferlg2.jpg" alt="Misión">
+        <h3 class="titulo-img">Misión</h3>
+      </div>
+      <div class="producto-info">
+        <p>
+          Facilitar la digitalización de farmacias mediante herramientas intuitivas, 
+          seguras y eficientes que mejoren la organización interna y el servicio al cliente, 
+          contribuyendo al crecimiento de los pequeños y medianos negocios farmacéuticos.
+        </p>
+      </div>
+    </div>
+
+    <div class="producto">
+      <div class="producto-img-container">
+        <img src="img/ferlg3.jpge" alt="Visión">
+        <h3 class="titulo-img">Visión</h3>
+      </div>
+      <div class="producto-info">
+        <p>
+          Convertirnos en la plataforma líder de gestión farmacéutica en Bolivia, 
+          impulsando la innovación y garantizando que cada farmacia tenga acceso a tecnología 
+          moderna para ofrecer un servicio más rápido, humano y confiable.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Productos -->
+<section id="productos" class="productos">
+  <h2>Nuestros Productos</h2>
+  <div class="productos-grid">
+    <div class="producto" data-id="1" data-precio="3.50" data-stock="15">
+      <img src="img/farma2.jpeg" alt="Producto 1">
+      <div class="producto-info">
+        <h3>Paracetamol 500 mg Blister (SAE)</h3>
+        <p>Paracetamol (acetaminofén) Analgésico y antipirético, inhibidor de la síntesis de prostaglandinas periférica y central por acción sobre la ciclooxigenasa. Bloquea la generación del impulso doloroso a nivel periférico. Actúa sobre el centro hipotalámico regulador de la temperatura.</p>
+        <span class="precio">Bs 3.50</span>
+        <span class="stock">Stock: 15</span>
+        <button class="btn agregar-carrito">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="producto" data-id="2" data-precio="75" data-stock="7">
+      <img src="img/farma1.jfif" alt="Producto 2">
+      <div class="producto-info">
+        <h3>Dextrometorfano (Jarabe)</h3>
+        <p>Medicamento antitusivo diseñado para el alivio sintomático de la tos seca (no productiva). Cada 5 ml de jarabe contienen 15 mg de dextrometorfano un supresor de la tos que actúa en el cerebro para reducir el reflejo de la tos proporcionando alivio de la tos irritativa y persistente que puede ser causado por resfriados gripe o irritaciones de garganta. Su formato en jarabe lo hace fácil de dosificar y agradable al paladar.</p>
+        <span class="precio">Bs 75</span>
+        <span class="stock">Stock: 7</span>
+        <button class="btn agregar-carrito">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="producto" data-id="3" data-precio="15.20" data-stock="10">
+      <img src="img/farma3.jfif" alt="Producto 3">
+      <div class="producto-info">
+        <h3>Ibuprofeno 400g (Comprimidos)</h3>
+        <p>Analgésico y antiinflamatorio de rápida acción diseñado para el alivio efectivo de dolores moderados a intensos y la reducción de la fiebre. Cada cápsula blanda contiene 400mg de Ibuprofeno un antiinflamatorio no esteroideo (AINE) reconocido por su capacidad para actuar rápidamente sobre el dolor la inflamación y la temperatura.</p>
+        <span class="precio">Bs 15.20</span>
+        <span class="stock">Stock: 10</span>
+        <button class="btn agregar-carrito">Agregar al carrito</button>
+      </div>
+    </div>
+  </div>
+
+</section>
+<section id="productos" class="productos">
+  <div class="productos-grid">
+    <div class="producto" data-id="1" data-precio="2" data-stock="15">
+      <img src="img/farma4.jpeg" alt="Producto 1">
+      <div class="producto-info">
+        <h3>Aspirina (Bayer)</h3>
+        <p>Para el dolor de cabeza.Ácido acetil salicílico 500mg. Analgésicos no narcóticos antipiréticos.</p>
+        <span class="precio">Bs 2</span>
+        <span class="stock">Stock: 15</span>
+        <button class="btn agregar-carrito">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="producto" data-id="2" data-precio="10" data-stock="7">
+      <img src="img/farma5.jfif" alt="Producto 2">
+      <div class="producto-info">
+        <h3>Trasil (Sobres)</h3>
+        <p>Paracetamol 1gr. Analgesicos no narcoticos antipireticos.</p>
+        <span class="precio">Bs 10</span>
+        <span class="stock">Stock: 7</span>
+        <button class="btn agregar-carrito">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="producto" data-id="3" data-precio="1" data-stock="10">
+      <img src="img/farma6.jfif" alt="Producto 3">
+      <div class="producto-info">
+        <h3>Aspirinetas 100mg</h3>
+        <p>Indicaciones terapeuticas: Prevención cardiovascular. Analgésicos no narcóticos antipiréticos.Principio activo: Acido acetil salicilico 100mg.</p>
+        <span class="precio">Bs 1</span>
+        <span class="stock">Stock: 10</span>
+        <button class="btn agregar-carrito">Agregar al carrito</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</section>
+<section id="productos" class="productos">
+  <div class="productos-grid">
+    <div class="producto" data-id="1" data-precio="90" data-stock="15">
+      <img src="img/farma7.jpeg" alt="Producto 1">
+      <div class="producto-info">
+        <h3>Remedol Duo (Jarabe)</h3>
+        <p>Jarabe.Paracetamol 125mg/5ml-ibuprofeno 100mg/5ml- . Analgesicos no narcoticos antipireticos.</p>
+        <span class="precio">Bs 90</span>
+        <span class="stock">Stock: 5</span>
+        <button class="btn agregar-carrito">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="producto" data-id="2" data-precio="10" data-stock="7">
+      <img src="img/farma8.jfif" alt="Producto 2">
+      <div class="producto-info">
+        <h3>Bioelecro (Comprimidos)</h3>
+        <p>Auxiliar en el tratamiento del dolor de cabeza migraña o jaqueca. también ayuda en el dolor de cabeza ocasional causado por insomnio posterior a traumatismos o aquel que se presenta durante el resfiado común debido a su acción analgésica y antipirética.</p>
+        <span class="precio">Bs 10</span>
+        <span class="stock">Stock: 7</span>
+        <button class="btn agregar-carrito">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="producto" data-id="3" data-precio="7.50" data-stock="10">
+      <img src="img/farma9.jfif" alt="Producto 3">
+      <div class="producto-info">
+        <h3>Migranol (Comprimidos)</h3>
+        <p>Paracetamol 650mg-cafeina 100mg-ergotamina tartrato 1mg. Analgésico antimigrañoso.</p>
+        <span class="precio">Bs 7.50</span>
+        <span class="stock">Stock: 10</span>
+        <button class="btn agregar-carrito">Agregar al carrito</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Productos -->
+
+ <section id="ofertas" class="ofertas">
+  <h2>Ofertas Especiales</h2>
+  <div class="ofertas-grid">
+    <div class="oferta">
+      <h3>Oferta 1</h3>
+      <img src="img/farma9.jfif" alt="Producto 3">
+      <p>20% de descuento en productos seleccionados.</p>
+      <p class="precio-oferta"><span class="antes">Bs 15.00</span> Bs 12.00</p>
+      <button class="btn comprar-oferta">Comprar ahora</button>
+    </div>
+
+    <div class="oferta">
+      <h3>Oferta 2</h3>
+      <img src="img/farma7.jpeg" alt="Producto 1">
+      <p>Compra 2 y lleva 3 en suplementos.</p>
+      <p class="precio-oferta"><span class="antes">Bs 25.00</span> Bs 25.00</p>
+      <button class="btn comprar-oferta">Comprar ahora</button>
+    </div>
+
+    <div class="oferta">
+      <h3>Oferta 3</h3>
+      <img src="img/farma5.jfif" alt="Producto 1">
+      <p>10% de descuento en vitaminas seleccionadas.</p>
+      <p class="precio-oferta"><span class="antes">Bs 75.00</span> Bs 60.00</p>
+      <button class="btn comprar-oferta">Comprar ahora</button>
+    </div>
+  </div>
+</section>
+
+<section id="ofertas" class="ofertas">
+  <div class="ofertas-grid">
+    <div class="oferta">
+      <h3>Oferta 4</h3>
+      <img src="img/farma10.jpeg" alt="Producto 3">
+      <p>20% de descuento en productos seleccionados.</p>
+      <p class="precio-oferta"><span class="antes">Bs 15.00</span> Bs 12.00</p>
+      <button class="btn comprar-oferta">Comprar ahora</button>
+    </div>
+
+    <div class="oferta">
+      <h3>Oferta 5</h3>
+      <img src="img/farma11.jpeg" alt="Producto 1">
+      <p>Compra 2 y lleva 3 en suplementos.</p>
+      <p class="precio-oferta"><span class="antes">Bs 25.00</span> Bs 25.00</p>
+      <button class="btn comprar-oferta">Comprar ahora</button>
+    </div>
+
+    <div class="oferta">
+      <h3>Oferta 6</h3>
+      <img src="img/farma12.jfif" alt="Producto 2">
+      <p>10% de descuento en vitaminas seleccionadas.</p>
+      <p class="precio-oferta"><span class="antes">Bs 75.00</span> Bs 60.00</p>
+      <button class="btn comprar-oferta">Comprar ahora</button>
+    </div>
+  </div>
+</section>
+
+  <!-- Blog -->
+  <section id="blog" class="blog">
+  <h2>Blog</h2>
+  <div class="blog-grid">
+    <article class="blog-item">
+      <h3>Consejo de Salud 1</h3>
+       <img src="img/img1" alt="Producto 2">
+      <p>Mantén hábitos de alimentación equilibrados
+
+No necesitas dietas extremas ni prohibirte cosas. Solo intenta que en tu día haya frutas, verduras, agua y comidas variadas. Tu cuerpo está en crecimiento, así que lo importante es nutrirlo bien.</p>
+      <a href="# class="btn leer-mas">Leer más</a>
+    </article>
+    <article class="blog-item">
+      <h3>Consejo de Salud 2</h3>
+       <img src="img/img2" alt="Producto 2">
+      <p>Muévete un poco cada día
+
+No es necesario ir al gimnasio. Puede ser caminar, bailar, jugar fútbol, saltar cuerda o hacer algo que te guste. Moverte ayuda a tu energía, tu sueño y tu estado de ánimo.</p>
+      <a href="#" class="btn leer-mas">Leer más</a>
+    </article>
+    <article class="blog-item">
+      <h3>Consejo de Salud 3</h3>
+       <img src="img/img3" alt="Producto 2">
+      <p>Dormir bien mejora tu memoria, tu humor y tu concentración en el cole. Intenta tener horarios más o menos regulares y evitar pantallas justo antes de dormir.</p>
+      <a href="#" class="btn leer-mas">Leer más</a>
+    </article>
+  </div>
+</section>
+
+
+  <!-- Contacto -->
+  <section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+    <form>
+      <input type="text" placeholder="Nombre" required>
+      <input type="email" placeholder="Correo" required>
+      <textarea placeholder="Mensaje" required></textarea>
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+    <div class="redes">
+      <a href="https://www.facebook.com/share/1EaXKiPgiG/">Facebook</a>
+      <a href="https://www.instagram.com/fer_p.v._lpk2007?igsh=NnJ1ZjZxcWM2eDI4">Instagram</a>
+      <a href="#https://wa.me/67440130">WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Carrito -->
+  <div id="carrito" class="carrito">
+  <button class="cerrar-carrito" onclick="toggleCarrito()">×</button>
+  <h3>Carrito de compras</h3>
+  <div id="carrito-items"></div>
+  <p>Total: $<span id="carrito-total">0.00</span></p>
+  <button class="btn" onclick="vaciarCarrito()">Vaciar Carrito</button>
+</div>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ferbri+. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

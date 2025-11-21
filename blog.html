@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ferbri+</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header>
+    <div class="logo-container">
+      <img src="img/Logo.png" alt="Ferbri+ Logo" height="80">
+      <h1>Ferbri+</h1>
+    </div>
+
+    <nav>
+      <div class="nav-contenedor">
+        <button class="menu" onclick="toggleMenu(this)">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-enlaces" id="navEnlaces">
+          <a href="index.html">Inicio</a>
+          <a href="SobreNosotros.html">Sobre Nosotros</a>
+          <a href="Productos.html">Productos</a>
+          <a href="ofertas.html">Ofertas</a>
+          <a href="blog.html">Blog</a>
+        <a href="contactanos.html">Contactanos</a>
+        </div>
+
+        <!-- Carrito -->
+        <div class="carrito-icono" onclick="toggleCarrito()">
+          🛒 <span id="carrito-count">0</span>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <section id="blog" class="blog">
+  <h2>Blog</h2>
+  <div class="blog-grid">
+    <article class="blog-item">
+      <h3>Consejo de Salud 1</h3>
+       <img src="img/img1" alt="Producto 2">
+      <p>Mantén hábitos de alimentación equilibrados
+
+No necesitas dietas extremas ni prohibirte cosas. Solo intenta que en tu día haya frutas, verduras, agua y comidas variadas. Tu cuerpo está en crecimiento, así que lo importante es nutrirlo bien.</p>
+      <a href="# class="btn leer-mas">Leer más</a>
+    </article>
+    <article class="blog-item">
+      <h3>Consejo de Salud 2</h3>
+       <img src="img/img2" alt="Producto 2">
+      <p>Muévete un poco cada día
+
+No es necesario ir al gimnasio. Puede ser caminar, bailar, jugar fútbol, saltar cuerda o hacer algo que te guste. Moverte ayuda a tu energía, tu sueño y tu estado de ánimo.</p>
+      <a href="#" class="btn leer-mas">Leer más</a>
+    </article>
+    <article class="blog-item">
+      <h3>Consejo de Salud 3</h3>
+       <img src="img/img3" alt="Producto 2">
+      <p>Dormir bien mejora tu memoria, tu humor y tu concentración en el cole. Intenta tener horarios más o menos regulares y evitar pantallas justo antes de dormir.</p>
+      <a href="#" class="btn leer-mas">Leer más</a>
+    </article>
+  </div>
+</section>
+
+
+  <!-- Contacto -->
+  <section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+    <form>
+      <input type="text" placeholder="Nombre" required>
+      <input type="email" placeholder="Correo" required>
+      <textarea placeholder="Mensaje" required></textarea>
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+    <div class="redes">
+      <a href="https://www.facebook.com/share/1EaXKiPgiG/">Facebook</a>
+      <a href="https://www.instagram.com/fer_p.v._lpk2007?igsh=NnJ1ZjZxcWM2eDI4">Instagram</a>
+      <a href="#https://wa.me/67440130">WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Carrito -->
+  <div id="carrito" class="carrito">
+  <button class="cerrar-carrito" onclick="toggleCarrito()">×</button>
+  <h3>Carrito de compras</h3>
+  <div id="carrito-items"></div>
+  <p>Total: $<span id="carrito-total">0.00</span></p>
+  <button class="btn" onclick="vaciarCarrito()">Vaciar Carrito</button>
+</div>
+ <!-- Footer -->
+  <footer>
+    <p>© 2025 Ferbri+. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

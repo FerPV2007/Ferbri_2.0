@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ferbri+</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header>
+    <div class="logo-container">
+      <img src="img/Logo.png" alt="Ferbri+ Logo" height="80">
+      <h1>Ferbri+</h1>
+    </div>
+
+    <nav>
+      <div class="nav-contenedor">
+        <button class="menu" onclick="toggleMenu(this)">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-enlaces" id="navEnlaces">
+          <a href="index.html">Inicio</a>
+          <a href="SobreNosotros.html">Sobre Nosotros</a>
+          <a href="Productos.html">Productos</a>
+          <a href="ofertas.html">Ofertas</a>
+          <a href="blog.html">Blog</a>
+          <a href="contactanos.html">Contactanos</a>
+        </div>
+
+        <!-- Carrito -->
+        <div class="carrito-icono" onclick="toggleCarrito()">
+          🛒 <span id="carrito-count">0</span>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <section id="ofertas" class="ofertas">
+  <h2>Ofertas Especiales</h2>
+  <div class="ofertas-grid">
+    <div class="oferta">
+      <h3>Oferta 1</h3>
+      <img src="img/farma9.jfif" alt="Producto 3">
+      <p>20% de descuento en productos seleccionados.</p>
+      <p class="precio-oferta"><span class="antes">Bs 15.00</span> Bs 12.00</p>
+      <button class="btn comprar-oferta">Comprar ahora</button>
+    </div>
+
+    <div class="oferta">
+      <h3>Oferta 2</h3>
+      <img src="img/farma7.jpeg" alt="Producto 1">
+      <p>Compra 2 y lleva 3 en suplementos.</p>
+      <p class="precio-oferta"><span class="antes">Bs 25.00</span> Bs 25.00</p>
+      <button class="btn comprar-oferta">Comprar ahora</button>
+    </div>
+
+    <div class="oferta">
+      <h3>Oferta 3</h3>
+      <img src="img/farma5.jfif" alt="Producto 1">
+      <p>10% de descuento en vitaminas seleccionadas.</p>
+      <p class="precio-oferta"><span class="antes">Bs 75.00</span> Bs 60.00</p>
+      <button class="btn comprar-oferta">Comprar ahora</button>
+    </div>
+  </div>
+</section>
+
+<section id="ofertas" class="ofertas">
+  <div class="ofertas-grid">
+    <div class="oferta">
+      <h3>Oferta 4</h3>
+      <img src="img/farma10.jpeg" alt="Producto 3">
+      <p>20% de descuento en productos seleccionados.</p>
+      <p class="precio-oferta"><span class="antes">Bs 15.00</span> Bs 12.00</p>
+      <button class="btn comprar-oferta">Comprar ahora</button>
+    </div>
+
+    <div class="oferta">
+      <h3>Oferta 5</h3>
+      <img src="img/farma11.jpeg" alt="Producto 1">
+      <p>Compra 2 y lleva 3 en suplementos.</p>
+      <p class="precio-oferta"><span class="antes">Bs 25.00</span> Bs 25.00</p>
+      <button class="btn comprar-oferta">Comprar ahora</button>
+    </div>
+
+    <div class="oferta">
+      <h3>Oferta 6</h3>
+      <img src="img/farma12.jfif" alt="Producto 2">
+      <p>10% de descuento en vitaminas seleccionadas.</p>
+      <p class="precio-oferta"><span class="antes">Bs 75.00</span> Bs 60.00</p>
+      <button class="btn comprar-oferta">Comprar ahora</button>
+    </div>
+  </div>
+</section>
+<!-- Carrito -->
+  <div id="carrito" class="carrito">
+  <button class="cerrar-carrito" onclick="toggleCarrito()">×</button>
+  <h3>Carrito de compras</h3>
+  <div id="carrito-items"></div>
+  <p>Total: $<span id="carrito-total">0.00</span></p>
+  <button class="btn" onclick="vaciarCarrito()">Vaciar Carrito</button>
+</div>
+
+ <!-- Footer -->
+  <footer>
+    <p>© 2025 Ferbri+. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
